@@ -1,41 +1,59 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My Portfolio - Gallery</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brevian Nakaddu | Gallery</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <h1>Gallery</h1>
-  
-  <p>
-    <a href="index.html">Home</a> | 
-    <a href="academics.html">Academic Background</a> | 
-    <a href="experience.html">Experience</a> | 
-    <a href="gallery.html">Gallery</a>
-  </p>
-  <hr>
+  <div class="container">
+    <!-- ===== Header ===== -->
+    <header>
+      <h1>PORTFOLIO GALLERY</h1>
+      <p>Snapshots of my professional journey and personal creativity</p>
+    </header>
 
-  <p>Here is my gallery:</p>
+    <!-- ===== Navigation ===== -->
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="academics.html">Academic Background</a>
+      <a href="experience.html">Experience</a>
+      <a href="gallery.html" class="active">Gallery</a>
+    </nav>
 
-  <p>
-    <img src="c:\Users\USER\OneDrive\Desktop\work.jpg" alt="Funny" width="250">
-    <br>Funny day
-  </p>
+    <!-- ===== Gallery Section ===== -->
+    <section class="gallery">
+      <h2>My Work & Activities</h2>
+      <p>Below are some highlights from my journey — projects, workshops, and personal creations that reflect my passion for technology and creativity.</p>
 
-  <p>
-    <img src="c:\Users\USER\OneDrive\Desktop\WEB\image..jpg" alt="Workshop" width="250">
-    <br>Networking Workshop
-  </p>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="images.jpg" alt="Funny day">
+          <div class="caption">Funny Day</div>
+        </div>
 
-  <p>
-    <img src="c:\Users\USER\OneDrive\Desktop\WEB\image...jpg" alt="Team Project" width="250">
-    <br>Team Collaboration
-  </p>
+        <div class="gallery-item">
+          <img src="Image..jpg" alt="Networking Workshop">
+          <div class="caption">Networking Workshop</div>
+        </div>
 
+        <div class="gallery-item">
+          <img src="images.jpg" alt="Team Project">
+          <div class="caption">Team Collaboration</div>
+        </div>
 
-  <p>
-    <img src="c:\Users\USER\OneDrive\Desktop\WEB\images.jpg" alt="Baking Work" width="250">
-    <br>Baking Creations
-  </p>
+        <div class="gallery-item">
+          <img src="Image..jpg" alt="Baking Work">
+          <div class="caption">Baking Creations</div>
+        </div>
+      </div>
+    </section>
 
+    <!-- ===== Footer ===== -->
+    <footer>
+      <p>© 2025 Brevian Nakaddu | Capturing moments of innovation and growth.</p>
+    </footer>
+  </div>
 </body>
 </html>
